@@ -375,7 +375,6 @@
     "brand": "Поло",
     "price": 7990,
     "sizes": [
-      "L",
       "XL"
     ],
     "category": "Лонгслив",
@@ -489,22 +488,6 @@
       "img/d1f56d60-eaac-438f-9047-8b743382f44f.jpg"
     ],
     "description": "Оригинал из офф. магазина C.P. Италии! \nРазмер: \nНовые, с комплектом биркок, CLG+  \nСостав: 100% премиальный хлопок\n\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
-  },
-  {
-    "name": "Толстовка Weekend Offender Kraviz Zip Black",
-    "brand": "Weekend Offender",
-    "price": 7990,
-    "sizes": [
-      "L"
-    ],
-    "category": "Джемпер",
-    "img": "img/3256e887-9074-4115-a7d9-a2c1dc52a746.jpg",
-    "images": [
-      "img/3256e887-9074-4115-a7d9-a2c1dc52a746.jpg",
-      "img/0ab2e1bd-02e8-423a-b1d8-888af7b7fccc.jpg",
-      "img/be5ef4ef-16c1-4e1e-bfa0-db714a56f369.jpg"
-    ],
-    "description": "Оригинал из бутиков Англии! Чеки из бутиков, на каждый товар!\nРазмер: \nСостав: премиальный хлопок, внутри микро-начос.\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
   },
   {
     "name": "Поло Fred Perry M1600 Plain White",
@@ -1354,21 +1337,6 @@
     "description": "Оригинальная продукция, из Англии!"
   },
   {
-    "name": "КЕПКА POLO RALPH LAUREN BALL COLLEGE GREEN",
-    "brand": "Ralph Lauren",
-    "price": 6790,
-    "sizes": [
-      "One Size"
-    ],
-    "category": "АКСЕССУАРЫ",
-    "img": "img/4eafedbe-615b-4666-a51c-11e2c46ff0fc.jpg",
-    "images": [
-      "img/4eafedbe-615b-4666-a51c-11e2c46ff0fc.jpg",
-      "img/a97c98ab-4a02-4f7c-bfd8-715ebdaa7cb0.jpg"
-    ],
-    "description": "Оригинал из бутиков Англии!\n- Made in Cambodia  \n- Состав: премиальный хлопок\nРазмер: Регулируется, на любую голову\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
-  },
-  {
     "name": "Шорты Weekend Offender Varadero Check",
     "brand": "Weekend Offender",
     "price": 5790,
@@ -1950,8 +1918,7 @@
     "brand": "Fred Perry",
     "price": 12990,
     "sizes": [
-      "L",
-      "XL"
+      "L"
     ],
     "category": "Джемпер",
     "img": "img/015a309f-e767-4595-aa41-9a752daf4f1c.jpg",
@@ -2315,8 +2282,7 @@
     "brand": "Fred Perry",
     "price": 23990,
     "sizes": [
-      "2XL",
-      "L"
+      "2XL"
     ],
     "category": "Жилет",
     "img": "img/d9befc2d-12b6-400a-812a-3930e1bda818.jpg",
