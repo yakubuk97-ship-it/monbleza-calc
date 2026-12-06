@@ -636,7 +636,6 @@
     "price": 53000,
     "sizes": [
       "42 UK (L/XL)",
-      "44 UK (XL/2XL)",
       "46 UK (2XL/3XL)"
     ],
     "category": "Жилет",
@@ -2239,7 +2238,6 @@
     "brand": "Толстовка",
     "price": 19490,
     "sizes": [
-      "L",
       "XL"
     ],
     "category": "Джемпер",
