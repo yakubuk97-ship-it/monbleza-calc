@@ -102,22 +102,6 @@
     "description": "Оригинал из бутика Англии! Есть документы о происхождении.\nMade in Italy | Единственная в РФ\nРазмер: L\nСостав: кожа, премиум класса. \n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
   },
   {
-    "name": "Олимпийка Sergio Tacchini Damarindo Maritime Baltic Sea",
-    "brand": "Sergio Tacchini",
-    "price": 13490,
-    "sizes": [
-      "M"
-    ],
-    "category": "Джемпер",
-    "img": "img/ceff072a-858f-42e5-bf67-0d8bd15a42c5.jpg",
-    "images": [
-      "img/ceff072a-858f-42e5-bf67-0d8bd15a42c5.jpg",
-      "img/384d6860-25c0-44dd-8d19-1a29ee00a4dc.jpg",
-      "img/861869d0-3161-4344-a98c-12a6f6c0e422.jpg"
-    ],
-    "description": "Оригинал из бутиков Англии!\nРазмер: \nСостав: 60% премиальный хлопок, 40% поли\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
-  },
-  {
     "name": "Футболка Fred Perry Crew Neck Black",
     "brand": "Fred Perry",
     "price": 5990,
@@ -1659,7 +1643,6 @@
     "brand": "Куртка",
     "price": 51000,
     "sizes": [
-      "2XL",
       "XL"
     ],
     "category": "Жилет",
