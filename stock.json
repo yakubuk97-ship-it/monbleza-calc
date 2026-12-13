@@ -401,8 +401,7 @@
     "brand": "Weekend Offender",
     "price": 3490,
     "sizes": [
-      "L",
-      "M"
+      "L"
     ],
     "category": "Лонгслив",
     "img": "img/dc5633fb-bb61-43f6-9b99-ef74067d5d0c.jpg",
@@ -1196,23 +1195,6 @@
     "description": "Оригинальная продукция\nСостав:100% премиальный хлопок"
   },
   {
-    "name": "Шорты Marshall Artist Birkdale Cargo Stone",
-    "brand": "Marshall Artist",
-    "price": 7490,
-    "sizes": [
-      "2XL"
-    ],
-    "category": "Шорты",
-    "img": "img/76794388-8aa2-4c95-ad30-c4583bf21ef0.jpg",
-    "images": [
-      "img/76794388-8aa2-4c95-ad30-c4583bf21ef0.jpg",
-      "img/25b1e50f-6c4c-4a76-8fec-19e487efa446.jpg",
-      "img/8fcd713e-717b-4380-953d-64efa779560d.jpg",
-      "img/76794388-8aa2-4c95-ad30-c4583bf21ef0.jpg"
-    ],
-    "description": "Оригинал из бутиков Англии!\nРазмер: \nСостав: 98% хлопок, 2 эластан\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
-  },
-  {
     "name": "Кепка New Balance Snapback Black",
     "brand": "New Balance",
     "price": 3990,
@@ -1805,21 +1787,6 @@
       "img/d597e1ce-1fc2-4ad6-a2c6-d6c8699a7383.jpg"
     ],
     "description": "Оригинал из бутика Италии! Документы и чеки из бутиков на каждый товар!\nНовая, с комплектом биркок, CLG+ \nРазмер: \nСостав: премиальный хлопок\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
-  },
-  {
-    "name": "Футболка Weekend Offender Mcmoney Navy Thunder",
-    "brand": "Weekend Offender",
-    "price": 3890,
-    "sizes": [
-      "M"
-    ],
-    "category": "Лонгслив",
-    "img": "img/258f3133-fbae-4dad-b500-68741bf52f6c.jpg",
-    "images": [
-      "img/258f3133-fbae-4dad-b500-68741bf52f6c.jpg",
-      "img/74a553e0-3420-4573-8fb3-eb7df5b4f398.jpg"
-    ],
-    "description": "Оригинал из бутиков Англии!\nРазмер: \nСостав: 100% премиальный хлопок\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
   },
   {
     "name": "Джемпер Weekend Offender Zip Vandium Charcoal",
