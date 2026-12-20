@@ -1391,6 +1391,7 @@
     "brand": "Куртка",
     "price": 51000,
     "sizes": [
+      "2XL",
       "L"
     ],
     "category": "Жилет",
@@ -1857,8 +1858,7 @@
     "brand": "Футболка",
     "price": 5490,
     "sizes": [
-      "2XL",
-      "XL"
+      "2XL"
     ],
     "category": "Лонгслив",
     "img": "img/08deaa99-0811-4bf1-b49e-0c2af597bad0.jpg",
