@@ -210,8 +210,7 @@
     "price": 13490,
     "sizes": [
       "2XL",
-      "L",
-      "XL"
+      "L"
     ],
     "category": "Джемпер",
     "img": "img/3188b569-221a-4b62-b0c9-7574d51a184a.jpg",
@@ -307,23 +306,6 @@
       "img/74e1d972-ffdf-4564-a3a4-ba809f424441.jpg"
     ],
     "description": "Оригинал из бутиков Англии! Чеки из бутиков, на каждый товар!\nРазмер: \nСостав: 100% премиальный хлопок\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
-  },
-  {
-    "name": "Футболка Fred Perry Tonal Ringer Black",
-    "brand": "Fred Perry",
-    "price": 6490,
-    "sizes": [
-      "M"
-    ],
-    "category": "Лонгслив",
-    "img": "img/199e30c9-5915-4aaa-aa92-f72a01a82727.jpg",
-    "images": [
-      "img/199e30c9-5915-4aaa-aa92-f72a01a82727.jpg",
-      "img/9757efff-de45-4397-a1ce-89f41f0ebc1d.jpg",
-      "img/da891368-b666-4e74-8a6f-325bb170a930.jpg",
-      "img/2c0573e4-7748-4ac5-bb5e-f242926a7641.jpg"
-    ],
-    "description": "Оригинал из бутиков Англии!\nРазмер: \nСостав: 100% премиальный хлопок\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
   },
   {
     "name": "Штаны C.P. Company Cargo Pants Satin",
@@ -510,8 +492,7 @@
     "brand": "Weekend Offender",
     "price": 5990,
     "sizes": [
-      "2XL (fact. XL)",
-      "3XL (fact. 2XL)"
+      "2XL (fact. XL)"
     ],
     "category": "Джемпер",
     "img": "img/4ef2b021-fea1-4e8d-befb-53c1aac1ad64.jpg",
@@ -1594,7 +1575,7 @@
     "brand": "Кроссовки",
     "price": 13990,
     "sizes": [
-      "43 EUR / 27 cm"
+      "44 EUR / 28 cm"
     ],
     "category": "Обувь",
     "img": "img/ac56e15b-cc27-4084-9b9a-1fc0eed8a147.jpg",
