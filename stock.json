@@ -308,24 +308,6 @@
     "description": "Оригинал из бутиков Англии! Чеки из бутиков, на каждый товар!\nРазмер: \nСостав: 100% премиальный хлопок\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
   },
   {
-    "name": "Штаны C.P. Company Cargo Pants Satin",
-    "brand": "Штаны",
-    "price": 22990,
-    "sizes": [
-      "54 / XL"
-    ],
-    "category": "Шорты",
-    "img": "img/123f3718-9e13-486f-90d7-2ca1586af59a.jpg",
-    "images": [
-      "img/123f3718-9e13-486f-90d7-2ca1586af59a.jpg",
-      "img/a0613272-44ec-4a10-b0da-896d0803eca0.jpg",
-      "img/6f9e1085-c11e-4bd3-afa3-090a0727913c.jpg",
-      "img/ba2bfb4e-65d2-4c72-8a2a-746d11677c35.jpg",
-      "img/f60de060-1866-4983-b1e3-3d2dc8c0709a.jpg"
-    ],
-    "description": "Оригинал из бутика Италии!\nНовые, с комплектом биркок, CLG+ \nMade in Tunisia\nРазмер: \nСостав: 98% премиальный хлопок, 2% эластан\n\nг. Москва - выдача и примерка по записи!\nДоставим ваш заказ в любую точку мира!"
-  },
-  {
     "name": "Куртка Barbour Bedale Waxed Archive Olive - Limited Edition",
     "brand": "Куртка",
     "price": 60000,
@@ -496,7 +478,7 @@
   {
     "name": "КУРТКА BARBOUR SHORT BEDALE WAXED FERN - ВОЩЕНАЯ",
     "brand": "КУРТКА",
-    "price": 48000,
+    "price": 52000,
     "sizes": [
       "M"
     ],
@@ -533,7 +515,7 @@
   {
     "name": "Куртка Barbour Вощеная Classic Beaufort Olive - Made in England",
     "brand": "Куртка",
-    "price": 55000,
+    "price": 56000,
     "sizes": [
       "44 UK (XL/2XL)",
       "46 UK (2XL/3XL)"
@@ -1182,7 +1164,7 @@
   {
     "name": "Куртка Barbour Вощеная Bedale Waxed Navy",
     "brand": "Куртка",
-    "price": 53000,
+    "price": 58000,
     "sizes": [
       "40 UK (M/L)"
     ],
@@ -1232,7 +1214,7 @@
   {
     "name": "Куртка Barbour Вощеная Beaufort Waxed Navy",
     "brand": "Куртка",
-    "price": 53000,
+    "price": 56000,
     "sizes": [
       "44 UK (XL/2XL)",
       "46 UK (2XL/3XL)"
@@ -1421,7 +1403,7 @@
   {
     "name": "Куртка Barbour Вощеная Ashby Waxed Olive",
     "brand": "Куртка",
-    "price": 51000,
+    "price": 55000,
     "sizes": [
       "XL"
     ],
